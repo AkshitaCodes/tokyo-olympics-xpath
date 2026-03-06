@@ -1,0 +1,64 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - separator [ref=e3]
+    - iframe [ref=e8]:
+      - generic [ref=f2e2]:
+        - generic [ref=f2e3]:
+          - checkbox "I'm not a robot" [ref=f2e7]
+          - generic [ref=f2e10]: I'm not a robot
+        - generic [ref=f2e11]:
+          - generic [ref=f2e14]: reCAPTCHA
+          - generic [ref=f2e15]:
+            - link "Privacy" [ref=f2e16] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/privacy/
+            - text: "-"
+            - link "Terms" [ref=f2e17] [cursor=pointer]:
+              - /url: https://www.google.com/intl/en/policies/terms/
+    - separator [ref=e9]
+    - generic [ref=e10]:
+      - text: About this page
+      - text: Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+      - link "Why did this happen?" [ref=e11] [cursor=pointer]:
+        - /url: "#"
+      - generic [ref=e12]:
+        - text: "IP address: 2405:201:5c1f:40ab:d71:f353:65d4:2f75"
+        - text: "Time: 2026-03-06T15:17:21Z"
+        - text: "URL: https://www.google.com/search?q=Tokyo+Olympics&sca_esv=c2c010e8b6a19da9&source=hp&ei=_e-qaffcFOXl2roP1O7foAU&iflsig=AFdpzrgAAAAAaar-DfjZrgG_uQIM1fpsHW8W0lOGttZQ&ved=0ahUKEwi3z83jyIuTAxXlslYBHVT3F1QQ4dUDCBY&uact=5&oq=Tokyo+Olympics&gs_lp=Egdnd3Mtd2l6Ig5Ub2t5byBPbHltcGljc0gXUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAA&sclient=gws-wiz&sei=_--qaZHhEczw1sQP0sqbyAc"
+  - iframe [active] [ref=e16]:
+    - dialog [ref=f5e3]:
+      - generic [ref=f5e4]:
+        - generic [ref=f5e7]:
+          - text: Select all squares with
+          - strong [ref=f5e8]: buses
+        - table [ref=f5e11]:
+          - rowgroup [ref=f5e12]:
+            - row [ref=f5e13]:
+              - button [ref=f5e14]
+              - button [ref=f5e17]
+              - button [ref=f5e20]
+              - button [ref=f5e23]
+            - row [ref=f5e26]:
+              - button [ref=f5e27]
+              - button [ref=f5e30]
+              - button [ref=f5e33]
+              - button [ref=f5e36]
+            - row [ref=f5e39]:
+              - button [ref=f5e40]
+              - button [ref=f5e43]
+              - button [ref=f5e46]
+              - button [ref=f5e49]
+            - row [ref=f5e52]:
+              - button [ref=f5e53]
+              - button [ref=f5e56]
+              - button [ref=f5e59]
+              - button [ref=f5e62]
+      - generic [ref=f5e68]:
+        - generic [ref=f5e69]:
+          - button "Get a new challenge" [ref=f5e71] [cursor=pointer]
+          - button "Get an audio challenge" [ref=f5e73] [cursor=pointer]
+          - button "Help" [ref=f5e75] [cursor=pointer]
+        - button "Skip" [ref=f5e77] [cursor=pointer]
+```
